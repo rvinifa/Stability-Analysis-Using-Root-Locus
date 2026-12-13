@@ -17,8 +17,16 @@ Computer with MATLAB software
 	From the value of K, analyse the stability.
 
 ## Program: 
+```
+num=[1]
+den=[1 15 50 0]
+sys=tf(num,den)
+rlocus(sys)
+[k poles]=rlocfind(sys)
+```
 
-## Output:
+## Output: 
+<img width="860" height="769" alt="image" src="https://github.com/user-attachments/assets/a1243bae-72b3-4d7a-a45c-5309fcc78359" />
 
 ## Result:
-Thus the root locus for the given transfer function was drawn and verified using MATLAB. The conditions for stability is ------------
+Thus the root locus for the given transfer function was drawn and verified using MATLAB. The conditions for stability is 744.551
